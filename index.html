@@ -5,14 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <!-- Header -->
     <header>
-        <h1>Kambukutti Vinitha</h1>
-        <p>Computer Science Engineering Student</p>
-    </header>
+    <h1>Kambukutti Vinitha</h1>
+    <p>Computer Science Engineering Student</p>
+
+    <button type="button" id="themeToggle">
+        Switch to Dark Mode
+    </button>
+</header>
 
     <!-- Navigation Menu -->
     <nav>
@@ -26,13 +32,11 @@
     <section id="about">
         <h2>About Me</h2>
 
-        <img src="profile.jpg"
-             alt="Profile photo of Vinitha"
-             width="150">
+       
 
         <p>
             Hello! I am Vinitha, a B.Tech Computer Science Engineering
-            student. I am interested in web development, data analysis,
+            student. I am interested in web development and data analysis,
             and learning new technologies. I enjoy building projects
             and improving my technical skills.
         </p>
@@ -45,11 +49,14 @@
         <ul>
             <li>HTML</li>
             <li>CSS</li>
+             <li>JavaScript</li>
+             <li>node.js</li>
+             <li>Express.js</li>
             <li>Python</li>
             <li>SQL</li>
             <li>Excel</li>
             <li>Power BI</li>
-            <li>JavaScript</li>
+           
         </ul>
     </section>
 
@@ -82,38 +89,47 @@
         </div>
     </section>
 
-    <!-- Contact Form -->
-    <section id="contact">
-        <h2>Contact Me</h2>
+   
+     <!-- Contact Form -->
+<section id="contact">
+    <h2>Contact Me</h2>
 
-        <form>
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name"
-                   placeholder="Enter your name" required>
+    <form id="contactForm" novalidate>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your name" required>
+        <p id="nameError" class="error-message"></p>
 
-            <br><br>
+        <br><br>
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email"
-                   placeholder="Enter your email" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email">
 
-            <br><br>
+        <p id="emailError" class="error-message"></p>
 
-            <label for="message">Message:</label>
-            <textarea id="message" name="message"
-                      placeholder="Enter your message"
-                      rows="5" required></textarea>
+        <br>
 
-            <br><br>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message"
+                  placeholder="Enter your message"
+                  rows="5" required></textarea>
 
-            <button type="submit">Send Message</button>
-        </form>
-    </section>
+        <p id="messageError" class="error-message"></p>
+        <br><br>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
 
     <!-- Footer -->
     <footer>
         <p>&copy; 2026 Vinitha Kambukutti. All rights reserved.</p>
     </footer>
+    <button id="backToTop" title="Back to Top">
+    ↑ Back to Top
+</button>
+    <script src="scripts/main.js"></script>
 
 </body>
 </html>
